@@ -26,6 +26,8 @@ CorpWingman is an open-source [Claude skill](https://docs.claude.com/en/docs/age
 
 Plus situations that can happen any time: PIPs, layoffs, conflict, harassment, burnout, pay gaps, pressure to resign.
 
+See the full [employee journey map](docs/employee-journey-map.md) for every stage's conversations, prep, records and edge cases.
+
 ## Install
 
 The skill is the [`corp-wingman/`](corp-wingman/) folder.
