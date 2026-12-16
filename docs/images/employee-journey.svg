@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1430" height="1150" viewBox="0 0 1430 1150" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B9B2A6"/></marker>
+<marker id="arn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2540"/></marker></defs>
+<rect width="1430" height="1150" fill="#F3EEE7"/>
+<text x="80" y="62" font-size="30" font-weight="600" fill="#1F2540" letter-spacing="-0.5">Goals set each cycle decide every review, promotion and <tspan font-family="'Instrument Serif', Georgia, 'Liberation Serif', serif" font-style="italic" font-weight="400" font-size="34">exit.</tspan></text>
+<text x="80" y="96" font-size="15" fill="#5E6275" letter-spacing="2">EMPLOYEE JOURNEY · 9 STAGES · CORPWINGMAN</text>
+<rect x="96" y="130" width="284" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="238.0" y="173.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">0. Offer and pay</text>
+<text x="238.0" y="201.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Recruiter, hiring mgr</text>
+<rect x="450" y="130" width="284" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="592.0" y="173.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">1. Onboarding</text>
+<text x="592.0" y="201.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Manager, HR, peers</text>
+<path d="M380,179 L448,179" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="84" y="262" width="1262" height="268" rx="18" fill="#EAE3D8" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="1322" y="292" text-anchor="end" font-family="'Instrument Serif', Georgia, 'Liberation Serif', serif" font-style="italic" font-size="20" fill="#1F2540">Yearly cycle, repeats every review period</text>
+<rect x="100" y="340" width="284" height="98" rx="14" fill="#1F2540" stroke="#1F2540" stroke-width="1.5"/>
+<text x="242.0" y="383.0" text-anchor="middle" font-size="21" font-weight="600" fill="#F3EEE7">2. Goal setting</text>
+<text x="242.0" y="411.0" text-anchor="middle" font-size="16.5" fill="#C9CCDA">Manager, skip-level</text>
+<rect x="418" y="340" width="284" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="560.0" y="383.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">3. Daily work</text>
+<text x="560.0" y="411.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Manager, peers, teams</text>
+<rect x="736" y="340" width="284" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="878.0" y="383.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">4. Mid-year check</text>
+<text x="878.0" y="411.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Manager</text>
+<rect x="1054" y="340" width="284" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="1196.0" y="383.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">5. Appraisal</text>
+<text x="1196.0" y="411.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Manager, HR</text>
+<path d="M384,389 L416,389" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<path d="M702,389 L734,389" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<path d="M1020,389 L1052,389" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<path d="M592,228 L592,282 L242,282 L242,338" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<path d="M1126,438 L1126,500 L242,500 L242,440" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<text x="684" y="490" text-anchor="middle" font-size="16" fill="#5E6275">next cycle: reset goals</text>
+<rect x="100" y="600" width="284" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="242.0" y="643.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">8. Resignation</text>
+<text x="242.0" y="671.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Manager, skip-level, HR</text>
+<rect x="573" y="600" width="284" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="715.0" y="643.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">7. Role change</text>
+<text x="715.0" y="671.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Old and new manager</text>
+<rect x="1054" y="600" width="284" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="1196.0" y="643.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">6. Promotion</text>
+<text x="1196.0" y="671.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Skip-level, committee</text>
+<path d="M242,530 L242,598" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<path d="M715,530 L715,598" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<path d="M1266,438 L1266,598" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<text x="1278" y="570" text-anchor="start" font-size="16" fill="#5E6275">eligible</text>
+<path d="M1338,649 L1372,649 L1372,316 L300,316 L300,338" fill="none" stroke="#1F2540" stroke-width="2"  marker-end="url(#arn)"/>
+<text x="1362" y="640" text-anchor="start" font-size="16" fill="#5E6275"></text>
+<text x="1394" y="470" transform="rotate(90 1394 470)" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Liberation Serif', serif" font-style="italic" font-size="19" fill="#1F2540">new level, new goals</text>
+<path d="M242,794 L370,850 L242,906 L114,850 z" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="242" y="857" text-anchor="middle" font-size="19" font-weight="500" fill="#1F2540">Accept counter?</text>
+<path d="M242,698 L242,792" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<rect x="470" y="801" width="300" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="620.0" y="844.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">Stay</text>
+<text x="620.0" y="872.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Get new terms in writing</text>
+<path d="M370,850 L468,850" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<text x="400" y="838" text-anchor="middle" font-size="16" fill="#5E6275">yes</text>
+<rect x="100" y="990" width="284" height="98" rx="14" fill="#FBF9F5" stroke="#D8D1C5" stroke-width="1.5"/>
+<text x="242.0" y="1033.0" text-anchor="middle" font-size="21" font-weight="600" fill="#1F2540">Exit</text>
+<text x="242.0" y="1061.0" text-anchor="middle" font-size="16.5" fill="#5E6275">Handover, F&amp;F, letters</text>
+<path d="M242,906 L242,988" fill="none" stroke="#B9B2A6" stroke-width="2"  marker-end="url(#ar)"/>
+<text x="256" y="940" text-anchor="start" font-size="16" fill="#5E6275">no</text>
+<path d="M100,1039 L40,1039 L40,179 L94,179" fill="none" stroke="#1F2540" stroke-width="2"  marker-end="url(#arn)"/>
+<text x="26" y="610" transform="rotate(-90 26 610)" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Liberation Serif', serif" font-style="italic" font-size="19" fill="#1F2540">next job: a new offer</text>
+<path d="M980,530 L980,828" stroke="#B9B2A6" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+<text x="994" y="790" text-anchor="start" font-size="16" fill="#5E6275">can interrupt any stage</text>
+<rect x="880" y="830" width="440" height="258" rx="16" fill="#EAE3D8" stroke="#B9B2A6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="908" y="872" font-size="21" font-weight="600" fill="#1F2540">Any <tspan font-family="'Instrument Serif', Georgia, 'Liberation Serif', serif" font-style="italic" font-weight="400" font-size="24">time</tspan></text>
+<text x="908" y="914" font-size="18" fill="#1F2540">New manager or re-org</text>
+<text x="908" y="950" font-size="18" fill="#1F2540">PIP or performance concern</text>
+<text x="908" y="986" font-size="18" fill="#1F2540">Layoff or role cut</text>
+<text x="908" y="1022" font-size="18" fill="#1F2540">Credit taken or conflict</text>
+<text x="908" y="1058" font-size="18" fill="#1F2540">Harassment or retaliation</text>
+</svg>

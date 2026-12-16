@@ -20,25 +20,11 @@ Edge cases are listed under each stage. Situations that can happen at any time, 
 
 ## The journey at a glance
 
-```mermaid
-flowchart LR
-    S0["0. Offer and compensation"] --> S1["1. Onboarding, first 90 days"]
-    S1 --> S2["2. Goal setting: KRAs and KPIs"]
-    S2 --> S3["3. Day-to-day work"]
-    S3 --> S4["4. Mid-year check-in"]
-    S4 --> S5["5. Appraisal, rating and pay"]
-    S5 -->|next cycle| S2
-    S5 --> S6["6. Promotion case"]
-    S6 -->|new level, new goals| S2
-    S5 --> S7["7. Role change or re-org"]
-    S7 -->|goal reset| S2
-    S5 --> S8["8. Resignation, retention and exit"]
-    S8 -->|counter-offer accepted| S2
-    S8 -->|next job| S0
-    style S2 fill:#fde68a,stroke:#b45309
-```
+![Employee journey map: 9 stages, the yearly goal cycle, promotion and exit loops, and situations that can happen any time](images/employee-journey.png)
 
-Stages 2 to 5 repeat every review cycle, so goal setting (highlighted) shapes everything after it. Promotion and role changes lead back into a new goal-setting round, and a counter-offer you accept puts you back in the cycle with new terms.
+Stages 2 to 5 repeat every review cycle, so goal setting (highlighted) shapes everything after it. A promotion leads to a new level and new goals, and a counter-offer you accept keeps you in the cycle on new terms. An exit leads to the next job's offer, so the career journey is a full loop. Situations in the "Any time" box can interrupt any stage.
+
+The diagram is also available as an [SVG](images/employee-journey.svg).
 
 ## The 9 stages in detail
 
